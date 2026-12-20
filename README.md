@@ -72,10 +72,11 @@ When minimized to the System Tray, the application is engineered to consume **< 
 
 ## Code Signing Policy
 
-Free code signing is provided by [SignPath.io](https://about.signpath.io/), using a certificate by the [SignPath Foundation](https://signpath.org/).
+Free code signing is provided by [SignPath.io](https://signpath.io/), using a certificate by the [SignPath Foundation](https://signpath.org/).
 
-Releases tagged with `v*` are built reproducibly via GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)) according to [signpath.yml](signpath.yml), generating verifiable SHA-256 checksums for `ozan.exe` and `ozan-apo.dll`.
-
-## License
+- **Committers & Reviewers:** Project maintainer ([GeOfRi0](https://github.com/GeOfRi0))
+- **Approvers:** Project maintainer ([GeOfRi0](https://github.com/GeOfRi0))
+- **Build Integrity:** Releases tagged with `v*` are built reproducibly via GitHub Actions ([.github/workflows/release.yml](.github/workflows/release.yml)) according to [signpath.yml](signpath.yml), generating verifiable SHA-256 checksums for `ozan.exe` and `ozan-apo.dll`.
+- **Privacy & Local-Only Guarantee:** **Ozan Soundboard** operates 100% offline. It does not connect to the internet, transmit telemetry, record or upload microphone audio, or log keystrokes. Global input hooks (`WH_KEYBOARD_LL`, `WH_MOUSE_LL`, Raw Input) are used strictly in-memory to trigger user-configured local soundboard hotkeys.
 
 This project is licensed under the [MIT License](LICENSE).
